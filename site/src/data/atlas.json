@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-11-30T07:00:34.881Z",
+    "generated_at": "2026-11-30T19:00:34.748Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -155,23 +155,23 @@
     }
   ],
   "stats": {
-    "loops_running": 44,
+    "loops_running": 43,
     "loops_total": 53,
-    "completed_oneshots": 9,
+    "completed_oneshots": 10,
     "loops_paused": 0,
     "patterns_in_use": 6,
-    "annotations_missing": 11,
+    "annotations_missing": 10,
     "retired_annotations": 0,
     "by_pattern": {
       "gate": 9,
       "brief": 4,
       "ritual": 7,
-      "unclassified": 11,
+      "unclassified": 10,
       "watcher": 8,
       "intake": 3,
       "sweep": 2
     },
-    "generated_at": "2026-11-30T07:00:34.881Z"
+    "generated_at": "2026-11-30T19:00:34.748Z"
   },
   "loops": [
     {
@@ -621,7 +621,7 @@
       "channels": [
         "Desk chat"
       ],
-      "state": "running",
+      "state": "completed",
       "annotated": false,
       "does": null,
       "why": null
@@ -1741,7 +1741,6 @@
   },
   "drift": {
     "unannotated": [
-      "Ripping surfacing W1 (of 4)",
       "Ripping surfacing W2 (of 4)",
       "Ripping surfacing W3 (of 4)",
       "Ripping surfacing W4 (of 4)",
