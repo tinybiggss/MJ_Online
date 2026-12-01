@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-11-30T22:00:34.821Z",
+    "generated_at": "2026-12-01T01:00:01.918Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -155,23 +155,23 @@
     }
   ],
   "stats": {
-    "loops_running": 43,
-    "loops_total": 53,
+    "loops_running": 44,
+    "loops_total": 54,
     "completed_oneshots": 10,
     "loops_paused": 0,
     "patterns_in_use": 6,
-    "annotations_missing": 10,
+    "annotations_missing": 11,
     "retired_annotations": 0,
     "by_pattern": {
       "gate": 9,
       "brief": 4,
       "ritual": 7,
-      "unclassified": 10,
+      "unclassified": 11,
       "watcher": 8,
       "intake": 3,
       "sweep": 2
     },
-    "generated_at": "2026-11-30T22:00:34.821Z"
+    "generated_at": "2026-12-01T01:00:01.918Z"
   },
   "loops": [
     {
@@ -399,6 +399,22 @@
       "annotated": true,
       "does": "Reads every profile's job store every fifteen minutes and tells me the first time a loop breaks — and once more when it recovers.",
       "why": "Repair waits for a third failure before it earns a card. That is correct for repair and wrong for notice: a loop that broke at nine and gets a card at noon has been quietly lying to me all morning."
+    },
+    {
+      "name": "Founding Federation send day — 08:15 PT",
+      "public_name": "Founding Federation send day — 08:15 PT",
+      "slug": "founding-federation-send-day-08-15-pt",
+      "band": "tend",
+      "pattern": null,
+      "cadence": "Tue & Wed, 08:15",
+      "schedule": "15 8 * * 2,3",
+      "channels": [
+        "Desk chat"
+      ],
+      "state": "running",
+      "annotated": false,
+      "does": null,
+      "why": null
     },
     {
       "name": "HGST HC510 10TB price watch",
@@ -1752,7 +1768,8 @@
       "ServerPartDeals 8TB drive price watch",
       "HGST HC510 10TB price watch",
       "Price-watch hourly window: restore standing cadence",
-      "homelab box price watch"
+      "homelab box price watch",
+      "Founding Federation send day — 08:15 PT"
     ],
     "retired": [],
     "plugins_unannotated": [
