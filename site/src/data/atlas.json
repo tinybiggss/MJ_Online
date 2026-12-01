@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-01T10:00:02.626Z",
+    "generated_at": "2026-12-01T11:00:48.181Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -171,7 +171,7 @@
       "intake": 3,
       "sweep": 2
     },
-    "generated_at": "2026-12-01T10:00:02.626Z"
+    "generated_at": "2026-12-01T11:00:48.181Z"
   },
   "loops": [
     {
@@ -1702,7 +1702,6 @@
       "archived",
       "blocked",
       "done",
-      "running",
       "scheduled",
       "todo"
     ]
