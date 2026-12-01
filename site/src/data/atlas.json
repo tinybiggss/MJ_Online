@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-01T03:01:00.491Z",
+    "generated_at": "2026-12-01T09:00:01.381Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -155,23 +155,23 @@
     }
   ],
   "stats": {
-    "loops_running": 43,
+    "loops_running": 42,
     "loops_total": 54,
-    "completed_oneshots": 11,
+    "completed_oneshots": 12,
     "loops_paused": 0,
     "patterns_in_use": 6,
-    "annotations_missing": 10,
+    "annotations_missing": 9,
     "retired_annotations": 0,
     "by_pattern": {
       "gate": 9,
       "brief": 4,
       "ritual": 7,
-      "unclassified": 10,
+      "unclassified": 9,
       "watcher": 8,
       "intake": 3,
       "sweep": 2
     },
-    "generated_at": "2026-12-01T03:01:00.491Z"
+    "generated_at": "2026-12-01T09:00:01.381Z"
   },
   "loops": [
     {
@@ -310,8 +310,8 @@
       "slug": "apc-be900g3-ups-price-watch",
       "band": "tend",
       "pattern": null,
-      "cadence": "Hourly, at :23",
-      "schedule": "23 * * * *",
+      "cadence": "Daily, 07:30",
+      "schedule": "30 7 * * *",
       "channels": [
         "Telegram"
       ],
@@ -342,8 +342,8 @@
       "slug": "cyberpower-cp1000pfclcd-price-watch",
       "band": "tend",
       "pattern": null,
-      "cadence": "Hourly, at :29",
-      "schedule": "29 * * * *",
+      "cadence": "Daily, 07:30",
+      "schedule": "30 7 * * *",
       "channels": [
         "Telegram"
       ],
@@ -422,8 +422,8 @@
       "slug": "hgst-hc510-10tb-price-watch",
       "band": "tend",
       "pattern": null,
-      "cadence": "Hourly, at :47",
-      "schedule": "47 * * * *",
+      "cadence": "Daily, 07:30",
+      "schedule": "30 7 * * *",
       "channels": [
         "Telegram"
       ],
@@ -605,7 +605,7 @@
       "channels": [
         "Telegram"
       ],
-      "state": "running",
+      "state": "completed",
       "annotated": false,
       "does": null,
       "why": null
@@ -712,8 +712,8 @@
       "slug": "serverpartdeals-8tb-drive-price-watch",
       "band": "tend",
       "pattern": null,
-      "cadence": "Hourly, at :41",
-      "schedule": "41 * * * *",
+      "cadence": "Daily, 07:30",
+      "schedule": "30 7 * * *",
       "channels": [
         "Telegram"
       ],
@@ -776,8 +776,8 @@
       "slug": "terramaster-d4-320-price-watch",
       "band": "tend",
       "pattern": null,
-      "cadence": "Hourly, at :35",
-      "schedule": "35 * * * *",
+      "cadence": "Daily, 07:30",
+      "schedule": "30 7 * * *",
       "channels": [
         "Telegram"
       ],
@@ -873,8 +873,8 @@
       "slug": "purchase-watch-redacted",
       "band": "harvest",
       "pattern": "watcher",
-      "cadence": "Hourly, at :05",
-      "schedule": "5 * * * *",
+      "cadence": "Every 12 hours",
+      "schedule": "every 720m",
       "channels": [
         "Telegram"
       ],
@@ -889,8 +889,8 @@
       "slug": "purchase-watch-family-project-redacted",
       "band": "harvest",
       "pattern": "watcher",
-      "cadence": "Hourly, at :11",
-      "schedule": "11 * * * *",
+      "cadence": "Daily, 09:00 & 21:00",
+      "schedule": "0 9,21 * * *",
       "channels": [
         "Telegram"
       ],
@@ -905,8 +905,8 @@
       "slug": "purchase-watch-workshop",
       "band": "harvest",
       "pattern": "watcher",
-      "cadence": "Hourly, at :17",
-      "schedule": "17 * * * *",
+      "cadence": "Daily, 07:30",
+      "schedule": "30 7 * * *",
       "channels": [
         "Telegram"
       ],
@@ -1767,7 +1767,6 @@
       "TerraMaster D4-320 price watch",
       "ServerPartDeals 8TB drive price watch",
       "HGST HC510 10TB price watch",
-      "Price-watch hourly window: restore standing cadence",
       "Founding Federation send day — 08:15 PT"
     ],
     "retired": [],
