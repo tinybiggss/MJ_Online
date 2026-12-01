@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T00:00:00.000Z",
+  "generated_at": "2026-12-01T00:00:00.000Z",
   "pages": {
     "kb-ai-how-mike-works": {
       "digest": "sha256:c866540ad4a13ab938900c5dba004b8901b749b2db487a25deee03516dd5f8ba",
@@ -16,10 +16,11 @@
       ]
     },
     "kb-business-distills": {
-      "digest": "sha256:7c786ad1b55c2b4a733d6291e500ea7cb2d7c705c1fafec665a1ccc126f33787",
-      "updated": "2026-10-24",
+      "digest": "sha256:34e44f41dfbd8439726dba919e1873f660b8791b0fcb716924d744a249ef0d4f",
+      "updated": "2026-12-01",
       "files": [
-        "kb-business-distills.md"
+        "kb-business-distills-part1.md",
+        "kb-business-distills-part2.md"
       ]
     },
     "kb-business-resilient-tomorrow": {
@@ -30,8 +31,8 @@
       ]
     },
     "kb-business-velocity-partners": {
-      "digest": "sha256:1e1553d6e5d845f285ff04e2b0ab9a23701a4e8c046fe4a472e2199fa418c05e",
-      "updated": "2026-11-17",
+      "digest": "sha256:a2d7192818e32b03f24b365eac4446ec5b5f10c535f661547bc2ab3672f49ae5",
+      "updated": "2026-12-01",
       "files": [
         "kb-business-velocity-partners-part1.md",
         "kb-business-velocity-partners-part2.md"

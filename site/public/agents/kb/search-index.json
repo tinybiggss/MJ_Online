@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T00:00:00.000Z",
+  "generatedAt": "2026-12-01T00:00:00.000Z",
   "endpoint": "/agents/query",
   "entries": [
     {
@@ -88,8 +88,8 @@
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "Distills",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
       "text": "Product. Career knowledge, made interviewable. Career documents → AI voice interview → recruiter-facing chatbot. The pitch: a person's knowledge base becomes an AI that answers questions about them — \"makes you appear wiser and AI-forward in your thinking.\" A hiring manager using it reported: *\"I found myself asking questions of Distills that I would not ask a candidate in person, so I got a much better understanding of what their knowledge base was.\"*"
     },
     {
@@ -97,8 +97,8 @@
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "Audiences",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
       "text": "1. Job seekers 2. Fractional businesses / consulting agencies 3. Solopreneurs + small teams"
     },
     {
@@ -106,8 +106,8 @@
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "Implementation",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
       "text": "distill-app (SaaS) + RAG_ChatBot/Distill (open source) — see ~/Dev/ Sandbox stage; production push needed"
     },
     {
@@ -115,8 +115,8 @@
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "Why It Matters",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
       "text": "build their own is the course's core deliverable Bridge to the Connectioning pivot (deferred — see Projects README) Career-coach channel + personal-network outreach lists exist in vault (Distills/), unworked — needs Mike's direct attention Sits under jonesco alongside its sibling businesses"
     },
     {
@@ -124,8 +124,8 @@
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "Open Items",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
       "text": "3 social-proof quotes to dig up (medical hiring manager quote above is one) Landing page: quotes above the fold Production push vs. continued sandbox Next build step (restated 2026-09-29, Todd Taber call): make portfolio data queryable by external agents — portfolio sites/K Bs become the data agents query. Source: People/David Levy.md log + Meetings/2026-09-29-Todd-Taber-Content-Signals.md"
     },
     {
@@ -133,8 +133,8 @@
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "Grill Outcome — 2026-10-05 (T-2026-10-02-NHM)",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
       "text": "Keep the name. The registry/Connectioning product is a separate product with its own name (rename shortlisted; the pick is Mike's gate) — decision record: Projects/Distills-vs-Registry-Relationship-2026-10-05.md. Distills is a 60-day experiment: YouTube portfolio-demo video as the storefront; price set at build. The demo = the Friday artifact: portfolio page made agent-queryable + a read-only Distills chatbot demo on a scoped security surface (Day 1 audit done 2026-10-05, card T-2026-10-05-AQW; thesis: agentic-web)."
     },
     {
@@ -142,8 +142,8 @@
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "SMB Tool Package — reviewed 2026-10-12; demand gate RUNNING",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
       "text": "Deliverables landed 2026-10-09 20:40: the SMB KB market scan (Distills/Competition/2026-10-10-smb-kb-market-scan.md, card T-2026-10-09-P5P) and the SMB pivot spec (Distills/Plans/2026-10-10-SMB-pivot-spec.md, card T-2026-10-09-XMS) — both Claude-Code-gate APPROVED (r2), vault commit 116e6c1. Reviewed and decided by Mike 2026-10-12 (weekly planning; cards P5P + XMS resolved) — still NOT a decided pivot: the OQ-1 demand gate is now RUNNING. OQ-1 approved with the Spock amendment — the P0 gate passes on *maintenance-willingness*: ≥3 of 10 discovery owners TAKE ongoing maintenance, where \"take\" is a money-adjacent commitment (a paid-build calendar slot, a written $200–350/mo services quote accepted for scheduling, or a verbal start date at the $79–99 company tier) — not expressed interest. Recruiting mix enforced: ≥5/10 cold recruits across ≥2 verticals. The original criterion (owners surfacing the answer-maintenance/agentic problem UNPROMPTED) is retired — the Reddit demand probe verified 0/49 sampled owner threads articulating agent-facing demand (Spock verdict (b), decision record Distills/Competition/2026-10-12-spock-gate-review.md, evidence memo Distills/Competition/2026-10-12-reddit-demand-probe.md). Agent-facing demand is no longer gate criteria — re-slotted as P2 roadmap + a services-deal pull metric (see agentic-web). OQ-2 decided: two-product structure — the individual/career product keeps legacy pricing unchanged; the company KB is a separate product with its own ladde"
     },
     {
@@ -151,17 +151,17 @@
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "Ratified 2026-10-16: amended gate + published pricing (W8Z)",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
-      "text": "Mike ratified the full re-evaluation decision set Fri 2026-10-16 (card T-2026-10-13-W8Z, resolved; package Distills/Re-evaluation/2026-10-12/90-synthesis.md §7). What changes: Gate amended (still running, resolves ≈ Oct 26): pass now requires ≥3/10 money-adjacent takes, ≥5 cold, ≥2 verticals and ≥1 undiscounted $149 take, with the volume question added to the call script. A pass on discounted $99 takes prices reality at $99 and must be decided as such. The 60-day-experiment claim and kill criteria above stand. Pricing ladder ratified — supersedes \"launch number deferred to the P1 Stripe row\": $490 build (+$250/$750 variants), $149/mo retainer with $99 as founding rate (first cohort only, never the lead price) and $249 Studio Care — published pre-gate on the offer/vertical pages. Invites and calls keep the $-math out until the gate reads. Career disposition: hold the product, repurpose-as-proof, trim pricing exposure to SMB visitors, career roadmap killed — zero new career spend. Build: static pre-gate pack approved (~10–14h: vertical pages, llms.txt refresh, handoff redirect, page-level freshness stamp); the prototype build team was dispatched 10-16 evening (T-2026-10-16-C1S, ~/Dev/distills-prototype, 19/19 e2e PASS, ship-order guard until the gate). Product Hunt skipped in the gate window (both tracks)."
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
+      "text": "Mike ratified the full re-evaluation decision set Fri 2026-10-16 (card T-2026-10-13-W8Z, resolved; package Distills/Re-evaluation/2026-10-12/90-synthesis.md §7). What changes: Gate amended (still running, resolves ≈ Oct 26): pass now requires ≥3/10 money-adjacent takes, ≥5 cold, ≥2 verticals and ≥1 undiscounted $149 take, with the volume question added to the call script. A pass on discounted $99 takes prices reality at $99 and must be decided as such. The 60-day-experiment claim and kill criteria above stand. Pricing ladder ratified — supersedes \"launch number deferred to the P1 Stripe row\": $490 build (+$250/$750 variants), $149/mo retainer with $99 as founding rate (first cohort only, never the lead price) and $249 Studio Care — published pre-gate on the offer/vertical pages. Superseded in part 2026-12-01: the ladder is ratified but unpublished — no ladder figure appears on any distills.app path (/, /services and /for-business return one 47 KB page, zero hits for 490/149); see § 2026-11-30. Invites and calls keep the $-math out until the gate reads. Career disposition: hold the product, repurpose-as-proof, trim pricing exposure to SMB visitors, career roadmap killed — zero new career spend. Build: static pre-gate pack approved (~10–14h: vertical pages, llms.txt refresh, handoff redirect, page-level freshness stamp); the prototype build team was dispatched 10-16 evening (T-2026-10-16-C1S, ~/Dev/distills-prototype, 19/19 e2e PASS, ship-order guard until the gate). Product Hu"
     },
     {
       "id": "kb-business-distills-prototype-ruled-not-there-yet-2026-10-21-t-2026-10-21-wq2",
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "Prototype ruled NOT-THERE-YET — 2026-10-21 (T-2026-10-21-WQ2)",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
       "text": "Mike reviewed the prototype and ruled it not there yet, with three conditions; a build-ready spec answering all three was authored in the design lane (Distills/Plans/2026-10-21-prototype-landing-and-flow-redesign-spec.md) and dual-gated. Nothing was implemented; no code was touched in either repo — the build card goes to dev-lead after Mike's read. Condition 1 — the landing must look like a landing page. The bar is the current prod landing (distills.app, verified live 200 this pass); the prototype is a 760px text column that reads like a README. The redesign adds a structured marketing page: sticky nav, split hero with a live artifact, a real pricing section, FAQ + FAQPage JSON-LD, a bottom CTA band. Condition 2 — ingest-first interview. The 19-field wall is replaced by ingest → editable pre-fill (each fact carries a source chip and a confidence tag) → an interview that asks only the gaps → one-click finish. The tacit layer is always asked in full; the site-covered skip was removed from the spec as contradicting the v1 law. Condition 3 — one-click finish. The server owns the loop (ingest → generate → export → publish) as a stage-then-swap with one atomic publish; zero shell commands in the user path. Mutation routes key. Gate: Claude Code APPROVE ×2 (implementation-ready); Codex BLOCK round 1 (6 objections) then BLOCK round 2 (3 remaining) — all 9 resolved by edit, two-round ceiling honored, no round 3. Residuals are implementation-time details, recorded in the spec. Laws res"
     },
     {
@@ -169,8 +169,8 @@
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "Recruiting rebuilt 2026-10-21 (gate still running)",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
       "text": "Mike rejected the 10-16 recruit list (his 10-16 evening ruling: \"recent contacts only; not SMB-fit\"). The list was rebuilt from his own LinkedIn connections — 1,549 rows screened → 39 SMB-fit owners, top-5 ranked — plus the 23-candidate cold source list, whose websites were verified 10-16: 15 total (5 warm + 10 cold) across e-com, insurance, agency, and clinic verticals. The gate math (≥2 verticals, ≥5 cold) holds. Nothing was sent by anyone — Mike sends every invite. The five paste-ready invites and the pre-registered three-question call script live in Operations/Briefings/2026-10-21-SMB-send-sheet.md; the three pre-registered questions run on the call, never in the invite. First three calls booked: Thu 10-22 (Rachel Grit, Dayu Yang) and Fri 10-23 (Angela Petraline). The 60-day experiment and kill criteria stand; the gate still resolves ~Oct 26. — SUPERSEDED 2026-10-23: those slots lapsed and the panel was re-weighted; see the section below."
     },
     {
@@ -178,9 +178,45 @@
       "pageId": "kb-business-distills",
       "title": "Distills",
       "section": "Panel re-weighted 2026-10-23 (gate still running, zero calls run)",
-      "updated": "2026-10-24",
-      "path": "/agents/kb/kb-business-distills.md",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part1.md",
       "text": "Source: Operations/Briefings/2026-10-21-SMB-send-sheet.md (refreshed Fri 2026-10-23 — header reads \"4th staging: slots lapsed + panel re-weighted per Mike's targeting ruling\") plus `Operations/Briefings/2026-10-23-money-path- decision-sheet.md`. Contradiction policy applied: the 10-21 booking claim above is kept and marked superseded. The 10-22/10-23 bookings did not run. New first three per the refreshed sheet: Rachel Grit (warm, Mon 10-26 10:00), Dayu Yang (warm, Mon 10-26 13:00), SolutoZeeX (cold, Tue 10-27 10:00), with backups named. One invite has actually gone out — the Dayu Yang LinkedIn DM, sent by Mike 2026-10-23. The 10-21 line \"nothing was sent by anyone\" is superseded to: Mike sent the Dayu invite; the other four are staged and unsent. Mike's 2026-10-23 targeting ruling (governs all future panel picks): probe subjects must be businesses whose day-job is maintaining other people's answers — service shops, multi-entity owners, clinics — not end-seller micro-resellers, who feel the drift but can't parse the offer or fund a subscription. Buyer-profile test before any slot: (1) do they understand \"keeping answers right across surfaces\" as a paid discipline? (2) do they already pay monthly for ops tooling? Three vintage/eBay reseller rows (Dorothea's Closet, KenPauls Treasures, Priced Nostalgia) were cut from the panel pool (not benched as backups); SolutoZeeX replaced them as the e-com leg. Gate math intact: 5 invites = 2 warm + 3 cold across e-com/insurance/clinic; fu"
+    },
+    {
+      "id": "kb-business-distills-2026-11-30-the-product-split-restated-and-the-individual-service-is-the-lead",
+      "pageId": "kb-business-distills",
+      "title": "Distills",
+      "section": "2026-11-30: the product split restated — and the individual service is the lead",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part2.md",
+      "text": "Mike, 2026-11-30: the product live on prod is for individuals; the company product is built but untested, and its first pilot is Velocity Partners. \"Right now I want to start with Distills as selling a service to individuals who are either job searching, consulting, or fractional work.\" The $490/$149 ladder belongs to the company KB and is untouched — still the owner-facing offer, still gated on a demand gate that has not run, still unpiloted. The individual service is a different offer, and the notes hold neither its shape (one-off engagement / monthly / package) nor its number, nor a single documented comparable for what a job seeker pays for résumé, LinkedIn, coaching or outplacement help. The number is anchored to a real comparable before it is set — never inherited from the company ladder. Leading with the individual side reverses a recorded decision. The 2026-10-16 ratification killed the career roadmap and committed \"zero new career spend\" (above). That is legitimate; it is recorded here as a reversal, not as a detail. Live check, 2026-12-01 03:2x PT: the company ladder is published nowhere on distills.app. /, /services and /for-business all return the same 47 KB page with zero occurrences of 490 or 149 — so the 10-16 claim that the ladder went \"published pre-gate on the offer/vertical pages\" is not true of production, twenty days on. The ladder stands as the product's price; the missing thing is the surface."
+    },
+    {
+      "id": "kb-business-distills-ruled-2026-11-30-the-app-tier-57-for-a-three-month-search-pass-t-2026-11-30-r7f",
+      "pageId": "kb-business-distills",
+      "title": "Distills",
+      "section": "Ruled 2026-11-30: the app tier — $57 for a three-month Search pass (T-2026-11-30-R7F)",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part2.md",
+      "text": "Mike, verbatim: \"yeah, let's go with A,\" then, on renewal, \"Renews after 3 months for a second 3 month term.\" Three steps, no surprises: 1. The Search pass — $19/mo billed once: $57 for three months, carrying today's Career entitlements. 2. Renews once at lapse into a second three-month term at the same $19 ($57). No step-up at the first lapse, no re-shopping, no means test. 3. After six months ($114 total) the subscriber steps to Career monthly at $49/mo, or annual $399 if they choose it. Why two terms and not one: the modal search is 3–5 months and the average is 9, so a single pass expired mid-search and dumped a job seeker onto $49/mo at the worst possible moment. Two terms cover the modal search for $57 — inside the ~$80/mo that the 9% of job seekers who pay for tools actually spend, and inside the $136 average spend on an entire search (Howdy, n=812) — and still step up for the long tail, with the $399 annual anchor untouched. Rejected on the same word: B Career $39/mo, $348/yr (gives up the $399 anchor permanently); C an unemployment rate with proof (means-tests the buyer at the worst moment); D a 6-month $174 pass (above the $136 average for an entire search). Unchanged and still single-sourced from the live site: Pro $24/mo or $199/yr; Career $49/mo or $399/yr; the annual toggle's 30% as the only discount; no student, unemployed or hardship rate exists, and none is created here. Free is a capability tier, not a demo (Mike, 11-30). It runs the full interview, generate"
+    },
+    {
+      "id": "kb-business-distills-hosting-and-margin-measured-2026-11-30-w55",
+      "pageId": "kb-business-distills",
+      "title": "Distills",
+      "section": "Hosting and margin — measured 2026-11-30 (W55)",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part2.md",
+      "text": "Hosting a profile is a $5/month flat Cloudflare cost, not per customer. The only variable line is inference: $0.0035 per visitor question on claude-haiku-4-5, the model chat runs today, and $0.00045 on claude-haiku-5-5 (released 2026-10-07; 4.5 is now Legacy) — 7.7× cheaper. Measured against production rather than modelled: 62 sessions (55 free / 7 paid) and 294 chat events in the product's whole life, 15 in the last 30 days → lifetime inference ≈ $1.02 against a $5/mo plan. R2's free 10 GB holds roughly 140k–600k profile KBs at the measured 16–71 KB each. The exposure is the caps, not hosting. chat.js limits are per *day* (free 20, pro/career 100, studio 200) — 3,000 questions a month on the paid tiers, i.e. $10.43 typical / $37.40 worst-case against the $19 pass: up to −97% margin on today's model, +74% on Haiku 5.5. Two holes. knowledge-chat is Pro-gated, runs Sonnet 4.6 ($3/$15) and has no rate limit of any kind (~$0.045/call). And the free tier's \"self-host on your own site\" does not move the inference: the downloaded widget ships apiEndpoint: 'YOUR_WORKER_URL/chat' — a placeholder — so the only endpoint that resolves is the worker's /api/chat/:slug, spending Mike's key. Recommendation on record, nothing applied: no hosting fee; switch chat to Haiku 5.5 (a one-line proposal on chat.js:45); cap knowledge-chat monthly; show questions-used in the dashboard."
+    },
+    {
+      "id": "kb-business-distills-the-landing-rebuild-spine-2026-12-01-copy-2026-12-02",
+      "pageId": "kb-business-distills",
+      "title": "Distills",
+      "section": "The landing rebuild — spine 2026-12-01, copy 2026-12-02",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-distills-part2.md",
+      "text": "Don's positioning spine (2026-12-01) answers the rebuild brief with the verdict *sharpen, not replace*: \"Distills turns what you've already built into a hosted page that answers as you — first person, 24/7 — so whoever's evaluating you arrives at the fit conversation instead of the proof conversation.\" The hero's mechanism is stated as felt experience — *at the table, some questions die of politeness; on this page, they come alive* — and the drill-in is shown as a pre-rendered four-line exchange of real question shapes, never an \"ask my AI a question\" gadget. Fit language is attributed to the people who evaluate (\"what we hear from the people who evaluate you\"), never a hiring-outcome promise; the demo personas (Dana Whitfield / Marcus Okafor) are fictional and never Mike's real profile. Perkins's final copy (2026-12-02, mockup C) carries Free / Pro / Career and shows the Search pass at $57 for three months, marked coming soon and not purchasable — the FAQ says plainly it cannot be bought yet — and creates no checkout API, entitlement or price identifier. It deliberately makes no Free self-host or widget claim, using \"download your knowledge base\" as the only export promise until the cost/haiku-5-5-knowledge-allowance branch deploys. That caution is what the W55 measurement above supports: the widget's placeholder endpoint means the promise would be false on the day it printed. OPEN — needs Mike's reconciliation before either story prints as final. The ruling says the pass re"
     },
     {
       "id": "kb-business-resilient-tomorrow-resilient-tomorrow",
@@ -250,7 +286,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "Velocity Partners",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part1.md",
       "text": "Consulting arm. Core revenue. The bridge that funds resilient-tomorrow."
     },
@@ -259,7 +295,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "Offer (repositioned 2026-08-21)",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part1.md",
       "text": "Shape: curriculum, one-to-many, bounded programs — not open-ended retainers IP: reusable by default (a curriculum compounds; a retainer doesn't) Stance: augment-not-replace — a commercial argument (stalled rollouts trace to fear), not just an ethical one Old offer (\"I rebuild your operations with agents\", bespoke): superseded; retained in history of Velocity Partners.md Pending hook change (Mike 2026-10-13, resume rebuild): \"Product Evaluation, Fractional COO, and AI Process Integration\" — replaces the resume-side hook; VP-site copy not yet updated (history 2026-10-15)."
     },
@@ -268,7 +304,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "Offerings Decomposition (2026-10-03; grill date Mon 2026-10-05)",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part1.md",
       "text": "Velocity Partners/Offerings-Analysis-2026-10-03.md (draft-for-grill, pricing estimates) reframes VP as one fractional-executive platform with three productized components: Offering 1 AI-readiness assessment (front door, est. $7.5K–$15K fixed) · Offering 2 knowledge base as source of truth for AI (delivery, est. $15K–$25K pilot + maintenance retainer) · Offering 3 AI instruction + certification cohorts (one-to-many scale lever, aligned with full rate set 2026-10-05: $10K/mo · 40h (direction + advisory, prototyping capped ≤10h/mo; floor $7.5K; max 2 concurrent retainers by the bandwidth (zero observed demand for the public/agent-discoverability half — an R&D bet, see agentic-web). Open grill questions: 90-day wedge, the Offering-2 builder trap vs \"director, not doer\", bandwidth covenant (max retainers). Analysis is grounded but supersedes nothing until Mike grills it 2026-10-05. *(Superseded 2026-11-16 for current rates: the estimate shapes and the $10K/mo · 40h rate set above are the 10-03 analysis, not the offer. The ruled ladder is Continuity $8,000 / Operating $16,000 / Embedded $24,000 a month — see \"Offer and Terms — Ruled 2026-11-16\". Kept as the analysis of record.)*"
     },
@@ -277,7 +313,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "Agentic-Web Offering Decided (2026-10-02; not yet built)",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part1.md",
       "text": "Mike's Gamma-rebuild answers (T-2026-09-25-GAM1, resolved 2026-10-02) made the agentic web VP's site-level offering: \"prepare your business for the Agentic web\" — knowledge bases, agentic indexes, KB-driven bots (same pattern as distills). velocitypartners.io to be rebuilt as a simple house-style page with that offer, findable by agents, made indexable (was noindex), DNS moved off GoDaddy to Cloudflare, \"26 years\" → 29. Implementation cards T-2026-10-02-VK7 (VP site) and T-2026-10-02-HAJ (jones-co.us rebuild) queued — decided, not built. Thesis detail: agentic-web."
     },
@@ -286,7 +322,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "Person-Brand Leg Live (2026-10-09); VP Site Blocked on Distills",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part1.md",
       "text": "The mikejones.online leg of the person-roof portfolio shipped. The live-portfolio change-set went to prod 2026-10-09 13:45 PT — commit 9b3c9b3, CI run 37988799634 (VK7 ship; card T-2026-10-09-CHZ) — with the LinkedIn-approved headline integrated and headshot-bw.png live on the homepage. Re-verified live in the 10-09 15:00 PT sweep: mikejones.online /agents/kb/index.json 200, /llms.txt 200, /agents/query?q=xbox returns the career-history result (mike-career-history). The KB→surface chain this run exercised is publication-layer's first live deployment. velocitypartners.io — REBUILT LOCALLY 2026-10-12, deploy-gated on Mike. *(Superseded 2026-10-26: the rebuild deployed to pages.dev and the design was rejected the same day — see \"VP Site: Position Approved, Frame Rejected\" below. Kept as history.)* House-style Astro page + agent layer (/llms.txt, /agents/kb, /agents/query) lives in ~/Dev/velocitypartners-io (commits bb3f1af / a652cfa / 609b66f; local-only — no remote, no deploy, DNS untouched; CC adversarial gate r2 APPROVE recorded in PLAN.md). 29-years fixed; content re-extracted and preserved verbatim per the CC gate; rate-free marketing belt (aborts on $-figures). Preview ready for Mike review; his 3 pending decisions: (1) approve the Cloudflare Pages deploy, (2) stand up mail routing or swap the displayed address (hello@velocitypartners.io is undeliverable today — zone has no MX/TXT, dig-verified), (3) approve the GoDaddy→Cloudflare NS cutover sequence. In prod, velocitypart"
     },
@@ -295,7 +331,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "VP Site: Position Approved, Frame Rejected (2026-10-26)",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part1.md",
       "text": "The 10-12 deploy gate finally opened — and closed on the other issue. Approved, then shipped to pages.dev. Mike read the index-v2 preview 2026-10-26 ~13:05 (\"I ran through the index-v2, and I think it's great. Let's go with it.\") — taken as confirming the five positioning lines in Velocity Partners/VP-Positioning-Rework-2026-10-16.md (the approving run made that ruling; it was never line-by-line with Mike and stays vetoable). Shipped to Cloudflare Pages project velocitypartners-io (commit e527b84, dual adversarial gate r4: Claude Code + Codex both APPROVE; /, /llms.txt, /agents/kb/index.json, /agents/query all probed green). Rejected ~15:50 the same day — design and frame, not positioning. Verbatim: *\"If I were to land on this page, I would not hire this company. The little eyebrows after Velocity Partners, the VP-01.rev2016: there's just so much, everything about this. I'm the eyebrow. I don't like the eyebrows.\"* The positioning approval stands; the furniture (kicker labels, visible VP-01 / rev 2026 build strings, deck-shaped section openers) does not. Three directions delivered 2026-10-26 15:43 (design lane, kanban t_9fe20a3f): a 9-failure mechanical critique plus three real HTML comps — A The Letter (Notion grammar), B Working Proof (Vercel grammar: proof in the first viewport), C The Brief (Coinbase grammar) — with RECOMMENDATION.md picking B on one deciding factor. All comps verified: banned-list clean, 1440/390 with no horizontal scroll, proof hrefs 200, cal.com CTA, n"
     },
@@ -304,7 +340,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "VP Brand Identity — Mark Generation Suspended (2026-11-06)",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part1.md",
       "text": "The site frame and the mark are two separate gates; both are open, on different terms. Mark v1 (2026-11-02, kanban t_f4310b8e) — four directions on one deciding factor (16px legibility): PROMPT, SHEAR, PROOF, RIG, recommendation PROOF. Rejected 2026-11-04 (\"one's a V, one is a weird-shaped box… there isn't anything special about any of these\"). What Mike values in the mark he already has: the check (getting things done) with a wave passing along it (movement). Mark v2 (2026-11-05) — swelled/ridden/woken stroke family rebuilt from the words, flat colour. Delivered; nominee rejected 2026-11-06, and a third round rejected the same day. Mark generation is now SUSPENDED — the failures were method failures, not drawing failures. The reworked process (post-mortem in ~/Dev/velocitypartners-io/design/IDENTITY-PROCESS.md, 2026-11-06): the brand brief never existed, so every round generated against agent-mined fragments; ideas were never vetoed before geometry, only finished artwork was; and every delivery was a naked symbol instead of the lockup in context. Replacement order: (1) one-page brief from the approved positioning lines only, Mike strikes/edits; (2) three word-level territories including monogram and wordmark-first, Mike strikes two; (3) one constructed lockup per surviving territory, delivered in context (header + LinkedIn + tab), veto-only; (4) spec + gate; (5) Daedalus swap ticket. Card: T-2026-11-02-9TK (velocity partners, high, mike) — blocked, and it no longer means \"pi"
     },
@@ -313,7 +349,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "VP Site: Park Overruled — Cutover Ordered (2026-11-09)",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part1.md",
       "text": "The posting decision is made; only the registrar chore is outstanding. 2026-11-09 weekly planning, Mike overruled the park: *\"I want to get the Velocity Partners page posted. We have to do the DNS cutover. That's it.\"* Target: Tuesday 2026-11-10 first thing (he said he might do it that evening). The park in *VP Site Blocked on Distills* held for consulting work and for the mark; it no longer holds for posting the page. The page that ships is already built, so for the site the copy question is closed: ~/Dev/velocitypartners-io/page/index.html, copy locked in COPY-2026-11-05.md, pricing locked in PRICING-2026-11-05.md — Shipping Read $18,000 fixed; Advisory $8,000/month, two days a month, three-month minimum. *(Superseded 2026-11-11: no fee is published publicly any more — the page reads \"Fixed fee\" / \"scoped after the read\" / \"monthly retainer\" and the figures are pitch-side only. Kept here as the state when the cutover ran.)* The art gate (mark/identity, T-2026-11-02-9TK) is still open and separate. Only step left is DNS: Mike pastes the two Cloudflare nameservers into the GoDaddy panel (~5 min), then `~/Dev/velocitypartners-io/scripts/dns-cutover.py zone|godaddy|wait|pages|verify` confirms propagation and that apex + www serve the new page. The domain carries no MX records, so the move cannot break email — the risk that usually blocks a cutover is absent here. Verified NOT performed at this pass (2026-11-10 03:01, dig + curl): NS still ns57/ns58.domaincontrol.com; apex A 3.1"
     },
@@ -322,7 +358,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "VP Site LIVE — Cutover Complete and Verified (2026-11-10)",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part2.md",
       "text": "The page is posted. velocitypartners.io serves the new build — the first time the rebuilt VP site has been reachable on the real domain. Cutover executed 2026-11-10 10:45 PT, verified complete 12:56 PT (card T-2026-11-05-NQN, now resolved). Mike renewed the domain first — the registry expired 2026-11-12, two days out, and expiry is now 2027-11-12 — then saved the Cloudflare nameservers at GoDaddy. Registry delegation verified as aitana.ns.cloudflare.com + jose.ns.cloudflare.com; zone velocitypartners.io (e3b3455598c0d492896d463a44096158, free plan) went active 10:51:46, 17 minutes after the save. Live proof on the real domain, all 200: / (title \"Velocity Partners — a read on your product and your pipeline\"), /five-places/, /llms.txt, /agents/query?q=decision (JSON), /agents/kb/index.json, /sitemap-index.xml, /robots.txt; www serves the same bytes. The old Gamma copy (\"Make Work Flow\") is gone from the apex — 0 occurrences — and both public resolvers return the Cloudflare pair. TLS is Google Trust Services WE1, valid 2026-11-10 → 2027-02-08. There was a ~1-hour public outage in the middle, and it is part of the record: at 10:51 the apex still answered 200 because resolvers held GoDaddy; once delegation moved, the Gamma page stopped serving and the new one had no certificate yet — ClientHello answered sslv3 alert handshake failure on apex and www, IPv4 and IPv6, while both Pages custom domains read pending. It cleared without intervention by 12:56. Rollback (paste ns57/ns58 bac"
     },
@@ -331,16 +367,25 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "Offer and Terms — Ruled 2026-11-16",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part2.md",
       "text": "The numbers are settled and, for the first time since 11-11, some of them are public again. Sources for this section: PRICING-2026-11-05.md (§\"The Shipping Read\", §tiers, §\"Commitment terms — ruled 2026-11-16\", §\"The re-read\"), COPY-2026-11-05.md §6, repo commits 9b0d263 → daf3715, and Tasks/T-2026-11-09-6K3 agent-log notes 15:42 / 16:09. The read: $18,000 fixed, three weeks, one at a time. 50% at kickoff, 50% on delivery of the package — two invoices, signature and handover. Full price always: nothing is credited against the read (the \"credit it against a fix, bank it for twelve months, 60-day window\" mechanic written earlier the same day was superseded 16:09 and lives only in that card). Three advisory tiers, not a discount range: Continuity $8,000/mo (2 sessions — the monthly decision record: what moved, what didn't, why, what's next, async between sessions) · Operating $16,000/mo (4 sessions — plus the rooms where the holes close: roadmap/plan review, the two-hire loop) · Embedded $24,000/mo (6–8 sessions — owns the mechanism: chairs the review, the decision log, queue discipline, the hiring loop end to end). Three-month minimum then month to month, cap three clients. Operating and Embedded are estimates until the first real conversation. Day counts are division by a day rate. The line that keeps the tiers apart: he owns the mechanism, never the deliverable. Commitment ladder — percentages, never dollars: 10% at 3 months, 15% at 6, 20% at 12, uniform across tiers → 3mo $7"
+    },
+    {
+      "id": "kb-business-velocity-partners-live-page-re-checked-2026-12-01-the-company-kb-pilot-lands-here",
+      "pageId": "kb-business-velocity-partners",
+      "title": "Velocity Partners",
+      "section": "Live page re-checked 2026-12-01; the company-KB pilot lands here",
+      "updated": "2026-12-01",
+      "path": "/agents/kb/kb-business-velocity-partners-part2.md",
+      "text": "Live, this pass: curl https://velocitypartners.io/ (27,154 bytes) returns zero hits for 18,000 / 8,000 / 16,000 / 24,000. The slots still read \"Fixed fee\" / \"scoped after the read\" / \"monthly retainer\"; the page's structure is the read (three weeks) → the fix (scoped after the read) or advisory (monthly retainer); the nav has \"Pricing\" with no number; and the credential still renders as \"CCAR-F certified by Anthropic, Aug 2026\" — the abbreviation the ICP forbids, live. So the 11-16 price build (daf3715) remains undeployed thirteen days on, and the live page is its own fourth positioning rather than the price-published page that ruling describes. The Distills company-KB pilot lands at VP first (Mike, 2026-11-30): VP becomes the proving ground for the untested company product, run on VP's own material, before it is sold to a client. Nothing in the pricing half changes — the read at $18,000 is still the only thing on offer to a client this month. Brief: Velocity Partners/2026-11-30-velocity-partners-gate-brief-and-target-list.md."
     },
     {
       "id": "kb-business-velocity-partners-strategic-frame",
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "Strategic Frame:",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part2.md",
       "text": "VP is a bridge, not a destination. Every engagement is judged on one question: *does this shorten the bridge or lengthen it?* Binding constraint is bandwidth, not values — a fully consumed 40-hour week is one whose work *feeds RT instead of competing with it*: aligned work produces two outputs from the same hours (the engagement + the RT material), unaligned work produces one."
     },
@@ -349,7 +394,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "Pipeline",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part2.md",
       "text": "Target buyer as stated 2026-11-13 (Mike, verbatim): *\"I want to shop people looking for RAG / KB / web agent ready for their businesses, product/workflow/team work or PM management as identified on Substack.\"* Ranked by warmth: RAG/KB/web agent (buying a build) → product/workflow/team (buying judgement) → PM (buying a steady hand). Sourcing is his own audience — Substack Notes replies on the last three RT pieces, reply-thread commenters on the RAG/KB and agent posts, subscribers who opened 3+ of the last 5 sends — not cold outbound, and the unit is one named person and one thirty-minute conversation (T-2026-11-13-12Z). This names the buyer; it does not supersede the 2026-08-21 ICP-approved offer shape (bounded curriculum)."
     },
@@ -358,7 +403,7 @@
       "pageId": "kb-business-velocity-partners",
       "title": "Velocity Partners",
       "section": "Open Items",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "path": "/agents/kb/kb-business-velocity-partners-part2.md",
       "text": "VP site: LIVE since 2026-11-10 12:56 PT — velocitypartners.io serves the new build on Cloudflare Pages (apex + www 200, TLS via Google Trust Services, www → apex 301). Closed on the way: the DNS cutover (T-2026-11-05-NQN resolved), the domain renewal to 2027-11-12, the home page's canonical/og tags and the www redirect (both shipped 13:41). Still true: the repo has no git remote, so every change is a wrangler upload (history 2026-11-10) VP site pricing posture: prices are published again — the read renders $18,000 and advisory renders the $8,000–$24,000 band (Mike's 2026-11-16 ruling, which reverses the 11-11 no-fee ruling and lives on the ruling record, not on the deployed page yet: source carries it since commit daf3715, live site still rate-free at 2026-11-17 03:01 PT). The commitment ladder stays in the room; booking via cal.com/jones-co/discovery. The $12M/$4M credentials stay on the page (verified in source and live). *(Superseded claim, kept: \"no fee published — 'Fixed fee' / 'scoped after the read' / 'monthly retainer', figures pitch-side only\" was true 2026-11-11 → 11-16 and is what production still serves.)* VP mark/identity: suspended until a one-page brand brief is approved (T-2026-11-02-9TK blocked; brief → territories → one lockup in context → veto-only → spec → swap). Separate gate from the site frame (history 2026-11-06) Pitch deck refresh to ICP-approved framing AAPD methodology retired (DEC-008, 2026-08-21) — \"still core, role evolving\" superseded 2026-10-15"
     },

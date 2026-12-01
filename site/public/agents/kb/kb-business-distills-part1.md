@@ -1,11 +1,11 @@
 ---
 id: kb-business-distills
-title: Distills
-updated: 2026-10-24
+title: Distills (part 1/2)
+updated: 2026-12-01
 source: Mike Jones public knowledge base (https://mikejones.online/llms.txt)
 ---
 
-# Distills
+# Distills (part 1/2)
 
 ## Distills
 
@@ -37,7 +37,7 @@ Deliverables landed 2026-10-09 20:40: the SMB KB market scan (Distills/Competiti
 
 ### Ratified 2026-10-16: amended gate + published pricing (W8Z)
 
-Mike ratified the full re-evaluation decision set Fri 2026-10-16 (card T-2026-10-13-W8Z, resolved; package Distills/Re-evaluation/2026-10-12/90-synthesis.md §7). What changes: Gate amended (still running, resolves ≈ Oct 26): pass now requires ≥3/10 money-adjacent takes, ≥5 cold, ≥2 verticals and ≥1 undiscounted $149 take, with the volume question added to the call script. A pass on discounted $99 takes prices reality at $99 and must be decided as such. The 60-day-experiment claim and kill criteria above stand. Pricing ladder ratified — supersedes "launch number deferred to the P1 Stripe row": $490 build (+$250/$750 variants), $149/mo retainer with $99 as founding rate (first cohort only, never the lead price) and $249 Studio Care — published pre-gate on the offer/vertical pages. Invites and calls keep the $-math out until the gate reads. Career disposition: hold the product, repurpose-as-proof, trim pricing exposure to SMB visitors, career roadmap killed — zero new career spend. Build: static pre-gate pack approved (~10–14h: vertical pages, llms.txt refresh, handoff redirect, page-level freshness stamp); the prototype build team was dispatched 10-16 evening (T-2026-10-16-C1S, ~/Dev/distills-prototype, 19/19 e2e PASS, ship-order guard until the gate). Product Hunt skipped in the gate window (both tracks).
+Mike ratified the full re-evaluation decision set Fri 2026-10-16 (card T-2026-10-13-W8Z, resolved; package Distills/Re-evaluation/2026-10-12/90-synthesis.md §7). What changes: Gate amended (still running, resolves ≈ Oct 26): pass now requires ≥3/10 money-adjacent takes, ≥5 cold, ≥2 verticals and ≥1 undiscounted $149 take, with the volume question added to the call script. A pass on discounted $99 takes prices reality at $99 and must be decided as such. The 60-day-experiment claim and kill criteria above stand. Pricing ladder ratified — supersedes "launch number deferred to the P1 Stripe row": $490 build (+$250/$750 variants), $149/mo retainer with $99 as founding rate (first cohort only, never the lead price) and $249 Studio Care — published pre-gate on the offer/vertical pages. Superseded in part 2026-12-01: the ladder is ratified but unpublished — no ladder figure appears on any distills.app path (/, /services and /for-business return one 47 KB page, zero hits for 490/149); see § 2026-11-30. Invites and calls keep the $-math out until the gate reads. Career disposition: hold the product, repurpose-as-proof, trim pricing exposure to SMB visitors, career roadmap killed — zero new career spend. Build: static pre-gate pack approved (~10–14h: vertical pages, llms.txt refresh, handoff redirect, page-level freshness stamp); the prototype build team was dispatched 10-16 evening (T-2026-10-16-C1S, ~/Dev/distills-prototype, 19/19 e2e PASS, ship-order guard until the gate). Product Hunt skipped in the gate window (both tracks).
 
 ### Prototype ruled NOT-THERE-YET — 2026-10-21 (T-2026-10-21-WQ2)
 

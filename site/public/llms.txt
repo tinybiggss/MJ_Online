@@ -12,7 +12,7 @@ Published writing: /feed/feed.json is the JSON Feed 1.1 of public posts, newest 
 
 - [How Mike Works](/agents/kb/kb-ai-how-mike-works.md): How to collaborate with Mike (for any agent or collaborator): Direct, peer-level, opinionated.
 - [Mike Jones — Career History (public facts)](/agents/kb/kb-ai-mike-career-history.md): Mike Jones has 29 years in gaming, entertainment, and media technology.
-- [Distills](/agents/kb/kb-business-distills.md): Product.
+- [Distills](/agents/kb/kb-business-distills-part1.md): Product.
 - [Resilient Tomorrow](/agents/kb/kb-business-resilient-tomorrow.md): Media + platform.
 - [Velocity Partners](/agents/kb/kb-business-velocity-partners-part1.md): Consulting arm.
 - [Jones Collaboration Company](/agents/kb/kb-company-jonesco.md): The parent entity.
