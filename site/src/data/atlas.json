@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-02T04:00:58.109Z",
+    "generated_at": "2026-12-02T05:00:57.809Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -156,8 +156,8 @@
   ],
   "stats": {
     "loops_running": 42,
-    "loops_total": 52,
-    "completed_oneshots": 10,
+    "loops_total": 50,
+    "completed_oneshots": 8,
     "loops_paused": 0,
     "patterns_in_use": 6,
     "annotations_missing": 9,
@@ -171,7 +171,7 @@
       "intake": 3,
       "sweep": 2
     },
-    "generated_at": "2026-12-02T04:00:58.109Z"
+    "generated_at": "2026-12-02T05:00:57.809Z"
   },
   "loops": [
     {
@@ -271,22 +271,6 @@
       "annotated": true,
       "does": "A single nudge at the hour the morning block can actually begin, and nothing before it.",
       "why": "The gap between available and started is where most of my day used to go."
-    },
-    {
-      "name": "20:18 backstop: wake the week-plan card only if the 20:12 guard failed",
-      "public_name": "20:18 backstop: wake the week-plan card only if the 20:12 guard failed",
-      "slug": "20-18-backstop-wake-the-week-plan-card-only-if-the-20-12-guard-failed",
-      "band": "tend",
-      "pattern": null,
-      "cadence": "once at 2026-11-24 20:18",
-      "schedule": "once at 2026-11-24 20:18",
-      "channels": [
-        "Local log"
-      ],
-      "state": "completed",
-      "annotated": false,
-      "does": null,
-      "why": null
     },
     {
       "name": "andromeda-research-wake (one-shot)",
@@ -497,22 +481,6 @@
       "annotated": true,
       "does": "Reads what arrived, applies a bar for what counts as important, and surfaces only the messages that clear it.",
       "why": "Inbox work is unbounded. A bar turns it into a finite queue."
-    },
-    {
-      "name": "MC night gate sweep",
-      "public_name": "MC night gate sweep",
-      "slug": "mc-night-gate-sweep",
-      "band": "tend",
-      "pattern": null,
-      "cadence": "once at 2026-11-24 20:15",
-      "schedule": "once at 2026-11-24 20:15",
-      "channels": [
-        "Desk chat"
-      ],
-      "state": "completed",
-      "annotated": false,
-      "does": null,
-      "why": null
     },
     {
       "name": "MC t_b8c0d7a5 codex r2 after usage reset",
