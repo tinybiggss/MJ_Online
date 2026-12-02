@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-02T10:00:58.269Z",
+    "generated_at": "2026-12-02T15:00:57.824Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -156,8 +156,8 @@
   ],
   "stats": {
     "loops_running": 42,
-    "loops_total": 49,
-    "completed_oneshots": 7,
+    "loops_total": 48,
+    "completed_oneshots": 6,
     "loops_paused": 0,
     "patterns_in_use": 6,
     "annotations_missing": 9,
@@ -171,7 +171,7 @@
       "intake": 3,
       "sweep": 2
     },
-    "generated_at": "2026-12-02T10:00:58.269Z"
+    "generated_at": "2026-12-02T15:00:57.824Z"
   },
   "loops": [
     {
@@ -490,22 +490,6 @@
       "pattern": null,
       "cadence": "Daily, 06:15",
       "schedule": "15 6 * * *",
-      "channels": [
-        "Desk chat"
-      ],
-      "state": "completed",
-      "annotated": false,
-      "does": null,
-      "why": null
-    },
-    {
-      "name": "MC wake: unblock t_01f0e0d0 (red_capable re-gate)",
-      "public_name": "MC wake: unblock t_01f0e0d0 (red_capable re-gate)",
-      "slug": "mc-wake-unblock-t-01f0e0d0-red-capable-re-gate",
-      "band": "tend",
-      "pattern": null,
-      "cadence": "once in 4h",
-      "schedule": "once in 4h",
       "channels": [
         "Desk chat"
       ],
