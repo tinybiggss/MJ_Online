@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-02T05:00:57.809Z",
+    "generated_at": "2026-12-02T10:00:58.269Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -156,8 +156,8 @@
   ],
   "stats": {
     "loops_running": 42,
-    "loops_total": 50,
-    "completed_oneshots": 8,
+    "loops_total": 49,
+    "completed_oneshots": 7,
     "loops_paused": 0,
     "patterns_in_use": 6,
     "annotations_missing": 9,
@@ -171,7 +171,7 @@
       "intake": 3,
       "sweep": 2
     },
-    "generated_at": "2026-12-02T05:00:57.809Z"
+    "generated_at": "2026-12-02T10:00:58.269Z"
   },
   "loops": [
     {
@@ -506,22 +506,6 @@
       "pattern": null,
       "cadence": "once in 4h",
       "schedule": "once in 4h",
-      "channels": [
-        "Desk chat"
-      ],
-      "state": "completed",
-      "annotated": false,
-      "does": null,
-      "why": null
-    },
-    {
-      "name": "NS m18e gate after quota reset",
-      "public_name": "NS m18e gate after quota reset",
-      "slug": "ns-m18e-gate-after-quota-reset",
-      "band": "tend",
-      "pattern": null,
-      "cadence": "once in 80m",
-      "schedule": "once in 80m",
       "channels": [
         "Desk chat"
       ],
