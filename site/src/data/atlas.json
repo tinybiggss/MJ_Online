@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-04T20:00:58.400Z",
+    "generated_at": "2026-12-04T21:00:58.838Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -155,23 +155,23 @@
     }
   ],
   "stats": {
-    "loops_running": 43,
-    "loops_total": 49,
+    "loops_running": 44,
+    "loops_total": 50,
     "completed_oneshots": 6,
     "loops_paused": 0,
     "patterns_in_use": 6,
-    "annotations_missing": 10,
-    "retired_annotations": 0,
+    "annotations_missing": 12,
+    "retired_annotations": 1,
     "by_pattern": {
       "gate": 9,
       "brief": 4,
       "ritual": 7,
-      "unclassified": 10,
+      "unclassified": 12,
       "watcher": 8,
-      "intake": 3,
+      "intake": 2,
       "sweep": 2
     },
-    "generated_at": "2026-12-04T20:00:58.400Z"
+    "generated_at": "2026-12-04T21:00:58.838Z"
   },
   "loops": [
     {
@@ -385,6 +385,22 @@
       "why": "Repair waits for a third failure before it earns a card. That is correct for repair and wrong for notice: a loop that broke at nine and gets a card at noon has been quietly lying to me all morning."
     },
     {
+      "name": "Follow-ups ping",
+      "public_name": "Follow-ups ping",
+      "slug": "follow-ups-ping",
+      "band": "tend",
+      "pattern": null,
+      "cadence": "Daily, 08:10",
+      "schedule": "10 8 * * *",
+      "channels": [
+        "Local log"
+      ],
+      "state": "running",
+      "annotated": false,
+      "does": null,
+      "why": null
+    },
+    {
       "name": "Founding Federation send day — 08:15 PT",
       "public_name": "Founding Federation send day — 08:15 PT",
       "slug": "founding-federation-send-day-08-15-pt",
@@ -433,6 +449,23 @@
       "why": null
     },
     {
+      "name": "Important-comms monitor",
+      "public_name": "Important-comms monitor",
+      "slug": "important-comms-monitor",
+      "band": "tend",
+      "pattern": null,
+      "cadence": "Every 30 minutes",
+      "schedule": "*/30 * * * *",
+      "channels": [
+        "Local log",
+        "Desk chat"
+      ],
+      "state": "running",
+      "annotated": false,
+      "does": null,
+      "why": null
+    },
+    {
       "name": "kb-nightly-maintenance",
       "public_name": "Knowledge-base gate",
       "slug": "knowledge-base-gate",
@@ -464,23 +497,6 @@
       "annotated": true,
       "does": "Re-measures a machine's throughput against its own baseline and reports the gap.",
       "why": "Hardware degrades politely. Nothing tells you it got slower."
-    },
-    {
-      "name": "Important-mail monitor",
-      "public_name": "Mail triage",
-      "slug": "mail-triage",
-      "band": "tend",
-      "pattern": "intake",
-      "cadence": "Every 30 minutes",
-      "schedule": "*/30 * * * *",
-      "channels": [
-        "Local log",
-        "Telegram"
-      ],
-      "state": "running",
-      "annotated": true,
-      "does": "Reads what arrived, applies a bar for what counts as important, and surfaces only the messages that clear it.",
-      "why": "Inbox work is unbounded. A bar turns it into a finite queue."
     },
     {
       "name": "MC t_b8c0d7a5 codex r2 after usage reset",
@@ -1677,6 +1693,7 @@
   },
   "drift": {
     "unannotated": [
+      "Important-comms monitor",
       "Ripping surfacing W2 (of 4)",
       "Ripping surfacing W3 (of 4)",
       "Ripping surfacing W4 (of 4)",
@@ -1686,9 +1703,12 @@
       "ServerPartDeals 8TB drive price watch",
       "HGST HC510 10TB price watch",
       "Founding Federation send day — 08:15 PT",
-      "Wispr meeting ingest"
+      "Wispr meeting ingest",
+      "Follow-ups ping"
     ],
-    "retired": [],
+    "retired": [
+      "Important-mail monitor"
+    ],
     "plugins_unannotated": [
       "obsidian-excalidraw-plugin"
     ],
