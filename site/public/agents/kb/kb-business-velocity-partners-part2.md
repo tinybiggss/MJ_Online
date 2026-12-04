@@ -1,11 +1,11 @@
 ---
 id: kb-business-velocity-partners
-title: Velocity Partners (part 2/2)
-updated: 2026-12-01
+title: Velocity Partners (part 2/3)
+updated: 2026-12-04
 source: Mike Jones public knowledge base (https://mikejones.online/llms.txt)
 ---
 
-# Velocity Partners (part 2/2)
+# Velocity Partners (part 2/3)
 
 ### VP Site LIVE — Cutover Complete and Verified (2026-11-10)
 
@@ -17,16 +17,4 @@ The numbers are settled and, for the first time since 11-11, some of them are pu
 
 ### Live page re-checked 2026-12-01; the company-KB pilot lands here
 
-Live, this pass: curl https://velocitypartners.io/ (27,154 bytes) returns zero hits for 18,000 / 8,000 / 16,000 / 24,000. The slots still read "Fixed fee" / "scoped after the read" / "monthly retainer"; the page's structure is the read (three weeks) → the fix (scoped after the read) or advisory (monthly retainer); the nav has "Pricing" with no number; and the credential still renders as "CCAR-F certified by Anthropic, Aug 2026" — the abbreviation the ICP forbids, live. So the 11-16 price build (daf3715) remains undeployed thirteen days on, and the live page is its own fourth positioning rather than the price-published page that ruling describes. The Distills company-KB pilot lands at VP first (Mike, 2026-11-30): VP becomes the proving ground for the untested company product, run on VP's own material, before it is sold to a client. Nothing in the pricing half changes — the read at $18,000 is still the only thing on offer to a client this month. Brief: Velocity Partners/2026-11-30-velocity-partners-gate-brief-and-target-list.md.
-
-### Strategic Frame:
-
-VP is a bridge, not a destination. Every engagement is judged on one question: *does this shorten the bridge or lengthen it?* Binding constraint is bandwidth, not values — a fully consumed 40-hour week is one whose work *feeds RT instead of competing with it*: aligned work produces two outputs from the same hours (the engagement + the RT material), unaligned work produces one.
-
-### Pipeline
-
-Target buyer as stated 2026-11-13 (Mike, verbatim): *"I want to shop people looking for RAG / KB / web agent ready for their businesses, product/workflow/team work or PM management as identified on Substack."* Ranked by warmth: RAG/KB/web agent (buying a build) → product/workflow/team (buying judgement) → PM (buying a steady hand). Sourcing is his own audience — Substack Notes replies on the last three RT pieces, reply-thread commenters on the RAG/KB and agent posts, subscribers who opened 3+ of the last 5 sends — not cold outbound, and the unit is one named person and one thirty-minute conversation (T-2026-11-13-12Z). This names the buyer; it does not supersede the 2026-08-21 ICP-approved offer shape (bounded curriculum).
-
-### Open Items
-
-VP site: LIVE since 2026-11-10 12:56 PT — velocitypartners.io serves the new build on Cloudflare Pages (apex + www 200, TLS via Google Trust Services, www → apex 301). Closed on the way: the DNS cutover (T-2026-11-05-NQN resolved), the domain renewal to 2027-11-12, the home page's canonical/og tags and the www redirect (both shipped 13:41). Still true: the repo has no git remote, so every change is a wrangler upload (history 2026-11-10) VP site pricing posture: prices are published again — the read renders $18,000 and advisory renders the $8,000–$24,000 band (Mike's 2026-11-16 ruling, which reverses the 11-11 no-fee ruling and lives on the ruling record, not on the deployed page yet: source carries it since commit daf3715, live site still rate-free at 2026-11-17 03:01 PT). The commitment ladder stays in the room; booking via cal.com/jones-co/discovery. The $12M/$4M credentials stay on the page (verified in source and live). *(Superseded claim, kept: "no fee published — 'Fixed fee' / 'scoped after the read' / 'monthly retainer', figures pitch-side only" was true 2026-11-11 → 11-16 and is what production still serves.)* VP mark/identity: suspended until a one-page brand brief is approved (T-2026-11-02-9TK blocked; brief → territories → one lockup in context → veto-only → spec → swap). Separate gate from the site frame (history 2026-11-06) Pitch deck refresh to ICP-approved framing AAPD methodology retired (DEC-008, 2026-08-21) — "still core, role evolving" superseded 2026-10-15; successor shapes: the agentic-web offering + the agent-terms/gate-review candidate (history 2026-10-15) RT content pipeline revival would create aligned-work capacity (rt-content-pipeline)
+Live, this pass: curl https://velocitypartners.io/ (27,154 bytes) returns zero hits for 18,000 / 8,000 / 16,000 / 24,000. The slots still read "Fixed fee" / "scoped after the read" / "monthly retainer"; the page's structure is the read (three weeks) → the fix (scoped after the read) or advisory (monthly retainer); the nav has "Pricing" with no number; and the credential still renders as "CCAR-F certified by Anthropic, Aug 2026" — the abbreviation the ICP forbids, live. So the 11-16 price build (daf3715) remains undeployed thirteen days on, and the live page is its own fourth positioning rather than the price-published page that ruling describes. The Distills company-KB pilot lands at VP first (Mike, 2026-11-30): VP becomes the proving ground for the untested company product, run on VP's own material, before it is sold to a client. Nothing in the pricing half changes — the read at $18,000 is still the only thing on offer to a client this month. *(Superseded later the same day, 2026-12-01 ~14:30 PT: a $300 front door went live — see "The front door is live — Website in 90 Minutes (2026-12-01)". The read is still what VP sells to a client; it was not the only priced thing for long. Kept as the state at this pass's 03:06.)* Brief: Velocity Partners/2026-11-30-velocity-partners-gate-brief-and-target-list.md.

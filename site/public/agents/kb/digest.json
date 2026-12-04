@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:00:00.000Z",
+  "generated_at": "2026-12-04T00:00:00.000Z",
   "pages": {
     "kb-ai-how-mike-works": {
       "digest": "sha256:c866540ad4a13ab938900c5dba004b8901b749b2db487a25deee03516dd5f8ba",
@@ -31,11 +31,12 @@
       ]
     },
     "kb-business-velocity-partners": {
-      "digest": "sha256:a2d7192818e32b03f24b365eac4446ec5b5f10c535f661547bc2ab3672f49ae5",
-      "updated": "2026-12-01",
+      "digest": "sha256:061c364604c2d9b2bdf718356b0d07bc4bee8a084817f8933a195c48a73be2b0",
+      "updated": "2026-12-04",
       "files": [
         "kb-business-velocity-partners-part1.md",
-        "kb-business-velocity-partners-part2.md"
+        "kb-business-velocity-partners-part2.md",
+        "kb-business-velocity-partners-part3.md"
       ]
     },
     "kb-company-jonesco": {
