@@ -107,6 +107,20 @@ const caseSlugOf = (projectName: string) => CASE_PROJECTS[projectName] ?? null;
           </p>
         </div>
 
+        {/* The way in to /system/: one standalone box above the groups.
+            The link is the whole box; the visible affordance is the one link. */}
+        <a class="system-link" href="/system">
+          <span class="system-link-text">
+            <span class="system-link-title">The system</span>
+            <span class="system-link-what">
+              A live map of the loops behind this site: the six shapes they are
+              built from, the rules that constrain them, the memory layer, and
+              the loop that repairs the rest.
+            </span>
+          </span>
+          <span class="system-link-go">See the system <span aria-hidden="true">→</span></span>
+        </a>
+
         {projectGroups.map((group) => (
           <div class="index-group">
             <h3>{group}</h3>

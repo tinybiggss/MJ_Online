@@ -217,6 +217,7 @@ export const pillars = [
 export const nav = [
   { label: "Work", href: "/work" },
   { label: "Writing", href: "/writing" },
+  { label: "System", href: "/system" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];

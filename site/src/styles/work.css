@@ -248,6 +248,57 @@
 }
 .index-item.read h4 a:hover { color: var(--accent-press); }
 
+/* ---- /work: the way in to /system/ ------------------------------------------ */
+
+/* One standalone box above the index groups: the name, what it is, one link.
+   The accent left rule is the same evidence mark as a plate keyline — the box
+   is keylined, not decorated: no eyebrow, no number, no furniture. */
+.system-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-xl);
+  margin-bottom: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid var(--hairline-strong);
+  border-left: 3px solid var(--accent);
+  background: var(--surface-2);
+  text-decoration: none;
+  transition:
+    border-color var(--dur-fast) var(--ease-out-expo),
+    background var(--dur-fast) var(--ease-out-expo);
+}
+.system-link:hover {
+  border-color: var(--accent);
+  background: var(--surface);
+}
+.system-link-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  max-width: var(--measure-doc);
+}
+.system-link-title {
+  font-family: var(--face-ui);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-strong);
+  letter-spacing: var(--track-ui);
+  color: var(--ink);
+}
+.system-link-what {
+  color: var(--ink-2);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+}
+.system-link-go {
+  font-family: var(--face-data);
+  font-size: var(--text-xs);
+  color: var(--accent);
+  white-space: nowrap;
+}
+.system-link:hover .system-link-go { text-decoration: underline; }
+
 /* Image plates: real screenshots, matted and keylined so they read as
    artifacts being tipped into the notebook, never as pasted exports.
    (Review fix 3: the raw white diagram exports needed a consistent plate
