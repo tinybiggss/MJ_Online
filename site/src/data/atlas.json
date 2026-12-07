@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-05T00:00:58.454Z",
+    "generated_at": "2026-12-07T19:01:00.417Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -155,23 +155,23 @@
     }
   ],
   "stats": {
-    "loops_running": 44,
-    "loops_total": 50,
+    "loops_running": 43,
+    "loops_total": 49,
     "completed_oneshots": 6,
     "loops_paused": 0,
     "patterns_in_use": 6,
-    "annotations_missing": 12,
+    "annotations_missing": 11,
     "retired_annotations": 1,
     "by_pattern": {
       "gate": 9,
       "brief": 4,
       "ritual": 7,
-      "unclassified": 12,
+      "unclassified": 11,
       "watcher": 8,
       "intake": 2,
       "sweep": 2
     },
-    "generated_at": "2026-12-05T00:00:58.454Z"
+    "generated_at": "2026-12-07T19:01:00.417Z"
   },
   "loops": [
     {
@@ -563,22 +563,6 @@
       "why": "A green build and a correct site are different claims. Only one of them is checkable from outside."
     },
     {
-      "name": "Ripping surfacing W1 (of 4)",
-      "public_name": "Ripping surfacing W1 (of 4)",
-      "slug": "ripping-surfacing-w1-of-4",
-      "band": "tend",
-      "pattern": null,
-      "cadence": "once at 2026-11-30 10:40",
-      "schedule": "once at 2026-11-30 10:40",
-      "channels": [
-        "Desk chat"
-      ],
-      "state": "completed",
-      "annotated": false,
-      "does": null,
-      "why": null
-    },
-    {
       "name": "Ripping surfacing W2 (of 4)",
       "public_name": "Ripping surfacing W2 (of 4)",
       "slug": "ripping-surfacing-w2-of-4",
@@ -589,7 +573,7 @@
       "channels": [
         "Desk chat"
       ],
-      "state": "running",
+      "state": "completed",
       "annotated": false,
       "does": null,
       "why": null
@@ -1694,7 +1678,6 @@
   "drift": {
     "unannotated": [
       "Important-comms monitor",
-      "Ripping surfacing W2 (of 4)",
       "Ripping surfacing W3 (of 4)",
       "Ripping surfacing W4 (of 4)",
       "APC BE900G3 UPS price watch",
