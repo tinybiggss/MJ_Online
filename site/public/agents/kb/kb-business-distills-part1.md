@@ -1,7 +1,7 @@
 ---
 id: kb-business-distills
 title: Distills (part 1/2)
-updated: 2026-12-01
+updated: 2026-12-08
 source: Mike Jones public knowledge base (https://mikejones.online/llms.txt)
 ---
 
@@ -21,7 +21,7 @@ distill-app (SaaS) + RAG_ChatBot/Distill (open source) — see ~/Dev/ Sandbox st
 
 ### Why It Matters
 
-build their own is the course's core deliverable Bridge to the Connectioning pivot (deferred — see Projects README) Career-coach channel + personal-network outreach lists exist in vault (Distills/), unworked — needs Mike's direct attention Sits under jonesco alongside its sibling businesses
+build their own is the course's core deliverable Sibling registry/matching product beside it — live as a prototype since 2026-09, its rename still Mike's gate, re-proposed 2026-12-07 through VP for Jessica Friday's community (wellbeing-registry) — the old "Connectioning pivot, deferred" line is superseded (history 2026-12-08) Career-coach channel + personal-network outreach lists exist in vault (Distills/), unworked — needs Mike's direct attention Sits under jonesco alongside its sibling businesses
 
 ### Open Items
 

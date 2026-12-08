@@ -1,7 +1,7 @@
 ---
 id: kb-business-distills
 title: Distills (part 2/2)
-updated: 2026-12-01
+updated: 2026-12-08
 source: Mike Jones public knowledge base (https://mikejones.online/llms.txt)
 ---
 

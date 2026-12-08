@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:00:00.000Z",
+  "generated_at": "2026-12-08T00:00:00.000Z",
   "pages": {
     "kb-ai-how-mike-works": {
       "digest": "sha256:c866540ad4a13ab938900c5dba004b8901b749b2db487a25deee03516dd5f8ba",
@@ -16,8 +16,8 @@
       ]
     },
     "kb-business-distills": {
-      "digest": "sha256:34e44f41dfbd8439726dba919e1873f660b8791b0fcb716924d744a249ef0d4f",
-      "updated": "2026-12-01",
+      "digest": "sha256:3d4277397e5f75cddf9da80ffaa7a5bac39aecd716052c967f30416a6dacb5c8",
+      "updated": "2026-12-08",
       "files": [
         "kb-business-distills-part1.md",
         "kb-business-distills-part2.md"
@@ -31,12 +31,13 @@
       ]
     },
     "kb-business-velocity-partners": {
-      "digest": "sha256:061c364604c2d9b2bdf718356b0d07bc4bee8a084817f8933a195c48a73be2b0",
-      "updated": "2026-12-04",
+      "digest": "sha256:330da3738395ca71b6a7f4e35aaba9c203b6325008878a359a7d1704cdcc7dc7",
+      "updated": "2026-12-08",
       "files": [
         "kb-business-velocity-partners-part1.md",
         "kb-business-velocity-partners-part2.md",
-        "kb-business-velocity-partners-part3.md"
+        "kb-business-velocity-partners-part3.md",
+        "kb-business-velocity-partners-part4.md"
       ]
     },
     "kb-company-jonesco": {

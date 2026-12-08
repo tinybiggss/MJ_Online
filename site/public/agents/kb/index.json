@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "generatedAt": "2026-12-08T00:00:00.000Z",
   "site": "https://mikejones.online",
   "description": "Read-only machine index of Mike Jones knowledge-base fact sheets. Human entry point: /llms.txt",
   "llmsTxt": "/llms.txt",
@@ -33,7 +33,7 @@
     {
       "id": "kb-business-distills",
       "title": "Distills",
-      "updated": "2026-12-01",
+      "updated": "2026-12-08",
       "summary": "Product.",
       "path": "/agents/kb/kb-business-distills-part1.md",
       "files": [
@@ -54,13 +54,14 @@
     {
       "id": "kb-business-velocity-partners",
       "title": "Velocity Partners",
-      "updated": "2026-12-04",
+      "updated": "2026-12-08",
       "summary": "Consulting arm.",
       "path": "/agents/kb/kb-business-velocity-partners-part1.md",
       "files": [
         "kb-business-velocity-partners-part1.md",
         "kb-business-velocity-partners-part2.md",
-        "kb-business-velocity-partners-part3.md"
+        "kb-business-velocity-partners-part3.md",
+        "kb-business-velocity-partners-part4.md"
       ]
     },
     {
