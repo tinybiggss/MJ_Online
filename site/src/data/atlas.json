@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-08T01:00:59.735Z",
+    "generated_at": "2026-12-08T09:01:00.439Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -156,8 +156,8 @@
   ],
   "stats": {
     "loops_running": 43,
-    "loops_total": 49,
-    "completed_oneshots": 6,
+    "loops_total": 48,
+    "completed_oneshots": 5,
     "loops_paused": 0,
     "patterns_in_use": 6,
     "annotations_missing": 11,
@@ -171,7 +171,7 @@
       "intake": 2,
       "sweep": 2
     },
-    "generated_at": "2026-12-08T01:00:59.735Z"
+    "generated_at": "2026-12-08T09:01:00.439Z"
   },
   "loops": [
     {
@@ -529,22 +529,6 @@
       "annotated": true,
       "does": "Watches for the periodic export that proves published posts exist, and records the ones it finds.",
       "why": "Distribution is a system with receipts. If a post is not recorded it did not happen."
-    },
-    {
-      "name": "Price-watch hourly window: restore standing cadence",
-      "public_name": "Price-watch hourly window: restore standing cadence",
-      "slug": "price-watch-hourly-window-restore-standing-cadence",
-      "band": "tend",
-      "pattern": null,
-      "cadence": "once at 2026-12-01 00:20",
-      "schedule": "once at 2026-12-01 00:20",
-      "channels": [
-        "Telegram"
-      ],
-      "state": "completed",
-      "annotated": false,
-      "does": null,
-      "why": null
     },
     {
       "name": "release-site-health",
