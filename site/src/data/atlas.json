@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-09T10:00:40.196Z",
+    "generated_at": "2026-12-09T17:00:40.482Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -155,23 +155,23 @@
     }
   ],
   "stats": {
-    "loops_running": 44,
+    "loops_running": 43,
     "loops_total": 49,
-    "completed_oneshots": 5,
+    "completed_oneshots": 6,
     "loops_paused": 0,
     "patterns_in_use": 6,
-    "annotations_missing": 12,
+    "annotations_missing": 11,
     "retired_annotations": 1,
     "by_pattern": {
       "gate": 9,
       "brief": 4,
       "ritual": 7,
-      "unclassified": 12,
+      "unclassified": 11,
       "watcher": 8,
       "intake": 2,
       "sweep": 2
     },
-    "generated_at": "2026-12-09T10:00:40.196Z"
+    "generated_at": "2026-12-09T17:00:40.482Z"
   },
   "loops": [
     {
@@ -411,7 +411,7 @@
       "channels": [
         "Desk chat"
       ],
-      "state": "running",
+      "state": "completed",
       "annotated": false,
       "does": null,
       "why": null
@@ -1685,7 +1685,6 @@
       "TerraMaster D4-320 price watch",
       "ServerPartDeals 8TB drive price watch",
       "HGST HC510 10TB price watch",
-      "Founding Federation send day — 08:15 PT",
       "Wispr meeting ingest",
       "Follow-ups ping",
       "kanban orphan sweep"
