@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-09T09:00:41.804Z",
+    "generated_at": "2026-12-09T10:00:40.196Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -155,23 +155,23 @@
     }
   ],
   "stats": {
-    "loops_running": 43,
-    "loops_total": 48,
+    "loops_running": 44,
+    "loops_total": 49,
     "completed_oneshots": 5,
     "loops_paused": 0,
     "patterns_in_use": 6,
-    "annotations_missing": 11,
+    "annotations_missing": 12,
     "retired_annotations": 1,
     "by_pattern": {
       "gate": 9,
       "brief": 4,
       "ritual": 7,
-      "unclassified": 11,
+      "unclassified": 12,
       "watcher": 8,
       "intake": 2,
       "sweep": 2
     },
-    "generated_at": "2026-12-09T09:00:41.804Z"
+    "generated_at": "2026-12-09T10:00:40.196Z"
   },
   "loops": [
     {
@@ -459,6 +459,22 @@
       "channels": [
         "Local log",
         "Desk chat"
+      ],
+      "state": "running",
+      "annotated": false,
+      "does": null,
+      "why": null
+    },
+    {
+      "name": "kanban orphan sweep",
+      "public_name": "kanban orphan sweep",
+      "slug": "kanban-orphan-sweep",
+      "band": "tend",
+      "pattern": null,
+      "cadence": "Every 10 minutes",
+      "schedule": "*/10 * * * *",
+      "channels": [
+        "Local log"
       ],
       "state": "running",
       "annotated": false,
@@ -1606,7 +1622,6 @@
       "archived",
       "blocked",
       "done",
-      "ready",
       "scheduled",
       "todo"
     ]
@@ -1672,7 +1687,8 @@
       "HGST HC510 10TB price watch",
       "Founding Federation send day — 08:15 PT",
       "Wispr meeting ingest",
-      "Follow-ups ping"
+      "Follow-ups ping",
+      "kanban orphan sweep"
     ],
     "retired": [
       "Important-mail monitor"
