@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:00:00.000Z",
+  "generatedAt": "2026-12-12T00:00:00.000Z",
   "site": "https://mikejones.online",
   "description": "Read-only machine index of Mike Jones knowledge-base fact sheets. Human entry point: /llms.txt",
   "llmsTxt": "/llms.txt",
@@ -97,11 +97,12 @@
     {
       "id": "kb-pipelines-publication-layer",
       "title": "Publication Layer",
-      "updated": "2026-11-10",
+      "updated": "2026-12-12",
       "summary": "What it is: the adapter layer between jonesco's KB and the public surfaces.",
-      "path": "/agents/kb/kb-pipelines-publication-layer.md",
+      "path": "/agents/kb/kb-pipelines-publication-layer-part1.md",
       "files": [
-        "kb-pipelines-publication-layer.md"
+        "kb-pipelines-publication-layer-part1.md",
+        "kb-pipelines-publication-layer-part2.md"
       ]
     },
     {

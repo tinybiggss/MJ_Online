@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:00:00.000Z",
+  "generated_at": "2026-12-12T00:00:00.000Z",
   "pages": {
     "kb-ai-how-mike-works": {
       "digest": "sha256:c866540ad4a13ab938900c5dba004b8901b749b2db487a25deee03516dd5f8ba",
@@ -62,10 +62,11 @@
       ]
     },
     "kb-pipelines-publication-layer": {
-      "digest": "sha256:1a48cc08f0e23284ea8d1310c7cbddac0c1e85bc07526099f87d02bb367cd6b8",
-      "updated": "2026-11-10",
+      "digest": "sha256:a8fdde97ebb3b3fda8503cc4bb0713423ebebe91700ba7932f51da7f3aa052d7",
+      "updated": "2026-12-12",
       "files": [
-        "kb-pipelines-publication-layer.md"
+        "kb-pipelines-publication-layer-part1.md",
+        "kb-pipelines-publication-layer-part2.md"
       ]
     },
     "kb-pipelines-rt-content-pipeline": {
