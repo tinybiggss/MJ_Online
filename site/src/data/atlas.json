@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-16T05:00:22.328Z",
+    "generated_at": "2026-12-16T22:00:22.078Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -171,7 +171,7 @@
       "intake": 2,
       "sweep": 2
     },
-    "generated_at": "2026-12-16T05:00:22.328Z"
+    "generated_at": "2026-12-16T22:00:22.078Z"
   },
   "loops": [
     {
@@ -1279,7 +1279,7 @@
       "line": "The seats work arrives in — and why they are separate profiles.",
       "thesis": "A profile is not a personality; it is a permission boundary with a voice. Each seat carries its own model, its own skills in scope, its own scheduler and its own lane on the board, so a judgement made in one seat cannot be quietly overruled by another seat's context. The roster is an org chart of what may be decided where — and the reason to keep a room of them instead of one good generalist is that no single context can hold the editor, the release manager and the red team at once without all three collapsing into the same agreeable voice. Seats do not call each other: work moves as a card carrying a written brief, picked up when that seat is free, so a handoff is a thing on the board rather than a conversation inside a context window — and it can be read back weeks later.",
       "derived_from": "hermes profiles",
-      "frame_label": "11 seats",
+      "frame_label": "12 seats",
       "items": [
         {
           "title": "Corvus",
@@ -1335,6 +1335,11 @@
           "title": "research",
           "meta": "research · cited argument maps",
           "body": "Cited argument maps: given a question, it returns what the record says with sources attached, and separates what is known from what is assumed. It exists so that 'we looked into it' is a claim that can be checked. This seat has no display name yet — an unnamed seat is one the orchestrator describes badly, which is worth fixing."
+        },
+        {
+          "title": "house",
+          "meta": "house",
+          "body": "Household voice assistant for Housemate satellites: HA, Spotify, calendar,"
         }
       ]
     },
@@ -1611,7 +1616,7 @@
     ]
   },
   "crew": {
-    "count": 11,
+    "count": 12,
     "seats": [
       {
         "alias": "default",
@@ -1656,6 +1661,10 @@
       {
         "alias": "research",
         "name": "research"
+      },
+      {
+        "alias": "house",
+        "name": "house"
       }
     ]
   },
@@ -1678,7 +1687,9 @@
     "plugins_unannotated": [
       "obsidian-excalidraw-plugin"
     ],
-    "seats_undescribed": [],
+    "seats_undescribed": [
+      "house"
+    ],
     "profiles_without_manifest": [
       ".deleted",
       "default",
