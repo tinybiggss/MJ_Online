@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:00:00.000Z",
+  "generatedAt": "2026-12-18T00:00:00.000Z",
   "site": "https://mikejones.online",
   "description": "Read-only machine index of Mike Jones knowledge-base fact sheets. Human entry point: /llms.txt",
   "llmsTxt": "/llms.txt",
@@ -23,7 +23,7 @@
     {
       "id": "kb-ai-mike-career-history",
       "title": "Mike Jones — Career History (public facts)",
-      "updated": "2026-10-20",
+      "updated": "2026-12-18",
       "summary": "Mike Jones has 29 years in gaming, entertainment, and media technology.",
       "path": "/agents/kb/kb-ai-mike-career-history.md",
       "files": [

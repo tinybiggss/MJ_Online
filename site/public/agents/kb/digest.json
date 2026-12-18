@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:00:00.000Z",
+  "generated_at": "2026-12-18T00:00:00.000Z",
   "pages": {
     "kb-ai-how-mike-works": {
       "digest": "sha256:c866540ad4a13ab938900c5dba004b8901b749b2db487a25deee03516dd5f8ba",
@@ -9,8 +9,8 @@
       ]
     },
     "kb-ai-mike-career-history": {
-      "digest": "sha256:8db79d366ca64529da7042a715d289fe3bd0f0f65c769101d9581e8a0b0948e9",
-      "updated": "2026-10-20",
+      "digest": "sha256:a36b4844b34a3af7a002d3a6def631529eba9c9b4be73bd41744f88dd7b6e3fd",
+      "updated": "2026-12-18",
       "files": [
         "kb-ai-mike-career-history.md"
       ]
