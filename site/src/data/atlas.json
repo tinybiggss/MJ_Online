@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-21T19:00:06.555Z",
+    "generated_at": "2026-12-28T19:00:17.037Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -156,8 +156,8 @@
   ],
   "stats": {
     "loops_running": 41,
-    "loops_total": 47,
-    "completed_oneshots": 6,
+    "loops_total": 46,
+    "completed_oneshots": 5,
     "loops_paused": 0,
     "patterns_in_use": 6,
     "annotations_missing": 9,
@@ -171,7 +171,7 @@
       "intake": 2,
       "sweep": 2
     },
-    "generated_at": "2026-12-21T19:00:06.555Z"
+    "generated_at": "2026-12-28T19:00:17.037Z"
   },
   "loops": [
     {
@@ -561,22 +561,6 @@
       "annotated": true,
       "does": "Compares what the live domain serves against what the last deploy actually built, and fails when they disagree.",
       "why": "A green build and a correct site are different claims. Only one of them is checkable from outside."
-    },
-    {
-      "name": "Ripping surfacing W4 (of 4)",
-      "public_name": "Ripping surfacing W4 (of 4)",
-      "slug": "ripping-surfacing-w4-of-4",
-      "band": "tend",
-      "pattern": null,
-      "cadence": "once at 2026-12-21 10:40",
-      "schedule": "once at 2026-12-21 10:40",
-      "channels": [
-        "Desk chat"
-      ],
-      "state": "completed",
-      "annotated": false,
-      "does": null,
-      "why": null
     },
     {
       "name": "RT Bluesky publish (post-title-test)",
