@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-28T19:00:17.037Z",
+    "generated_at": "2026-12-31T18:00:18.480Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -155,9 +155,9 @@
     }
   ],
   "stats": {
-    "loops_running": 41,
+    "loops_running": 40,
     "loops_total": 46,
-    "completed_oneshots": 5,
+    "completed_oneshots": 6,
     "loops_paused": 0,
     "patterns_in_use": 6,
     "annotations_missing": 9,
@@ -167,11 +167,11 @@
       "brief": 4,
       "ritual": 7,
       "unclassified": 9,
-      "watcher": 8,
+      "watcher": 7,
       "intake": 2,
       "sweep": 2
     },
-    "generated_at": "2026-12-28T19:00:17.037Z"
+    "generated_at": "2026-12-31T18:00:18.480Z"
   },
   "loops": [
     {
@@ -766,7 +766,7 @@
       "channels": [
         "Telegram"
       ],
-      "state": "running",
+      "state": "completed",
       "annotated": true,
       "does": "The same price-watch pattern, running on a build for someone else's house. Details withheld.",
       "why": "Same loop, different owner — which is the point of building loops rather than one-off tasks."
