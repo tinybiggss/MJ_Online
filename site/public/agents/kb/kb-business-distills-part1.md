@@ -1,7 +1,7 @@
 ---
 id: kb-business-distills
 title: Distills (part 1/2)
-updated: 2026-12-08
+updated: 2026-12-31
 source: Mike Jones public knowledge base (https://mikejones.online/llms.txt)
 ---
 
@@ -13,7 +13,7 @@ Product. Career knowledge, made interviewable. Career documents → AI voice int
 
 ### Audiences
 
-1. Job seekers 2. Fractional businesses / consulting agencies 3. Solopreneurs + small teams
+1. Job seekers 2. Fractional businesses / consulting agencies 3. Solopreneurs + small teams *Superseded on the live surface 2026-12-31 (live fetch of distills.app): the site's "Who is this for?" names four — freelancers and consultants, job seekers, coaches and advisors, speakers — and runs /for-coaches, /for-freelancers, /for-job-seekers routes. The three above are the earlier
 
 ### Implementation
 

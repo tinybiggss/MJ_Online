@@ -1,7 +1,7 @@
 ---
 id: kb-ai-mike-career-history
 title: Mike Jones — Career History (public facts)
-updated: 2026-12-18
+updated: 2026-12-27
 source: Mike Jones public knowledge base (https://mikejones.online/llms.txt)
 ---
 

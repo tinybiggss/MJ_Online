@@ -1,7 +1,7 @@
 ---
 id: kb-business-velocity-partners
 title: Velocity Partners (part 1/4)
-updated: 2026-12-26
+updated: 2026-12-27
 source: Mike Jones public knowledge base (https://mikejones.online/llms.txt)
 ---
 
