@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "generated_at": "2026-12-31T18:00:18.480Z",
+    "generated_at": "2027-01-01T19:00:20.282Z",
     "source": "hermes scheduler store on the owning machine",
     "contract": "committed artifact; CI ships it, never regenerates it"
   },
@@ -155,15 +155,15 @@
     }
   ],
   "stats": {
-    "loops_running": 40,
+    "loops_running": 39,
     "loops_total": 46,
-    "completed_oneshots": 6,
+    "completed_oneshots": 7,
     "loops_paused": 0,
     "patterns_in_use": 6,
     "annotations_missing": 9,
     "retired_annotations": 1,
     "by_pattern": {
-      "gate": 9,
+      "gate": 8,
       "brief": 4,
       "ritual": 7,
       "unclassified": 9,
@@ -171,7 +171,7 @@
       "intake": 2,
       "sweep": 2
     },
-    "generated_at": "2026-12-31T18:00:18.480Z"
+    "generated_at": "2027-01-01T19:00:20.282Z"
   },
   "loops": [
     {
@@ -347,7 +347,7 @@
       "channels": [
         "Session that fired it"
       ],
-      "state": "running",
+      "state": "completed",
       "annotated": true,
       "does": "Once a month, checks whether a vendor I decided to walk away from has billed me anyway.",
       "why": "A decision is not done when I make it. It is done when something is watching the party that disagrees with it."
